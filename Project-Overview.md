@@ -3,7 +3,7 @@
 The motivation of this project is to create a **home environment monitoring & control system**. The complete system contains one central unit that controlls remotely heater/AC and set of remote sensors that measure temperature and humidity. Additional temperature/humidtiy sensor is connected directly to the central unit. User interface consists of display and push-buttons connected to central unit.
 The goal of this project is to create basic working version of central unit that collects temperature and humidity from local and remote sensors and sends appropriate commands to heater/AC. All data are presented on display. Using push-buttons user can switch off/on heater/AC and change required temperature.
 
-<img width="812" height="414" alt="image" src="https://github.com/user-attachments/assets/c4e0d12e-07bb-4e4a-ac92-1a080624e993" />
+<img width="843" height="447" alt="image" src="https://github.com/user-attachments/assets/6adbf706-c9f7-45b8-8d98-c33c63803b13" />
 
 As central unit a Raspberry Pi3 is used with Linux. The remote temperature/humidity sensors are based on ESP32 devices (not part of this project) and communicate with the central unit over Bluetooth LE. The commands to heater/AC are sent over WiFi. Other hardware devices connected directly to the central unit uses GPIO (push-buttons), one-wire (sensor) and SPI (display).
 
